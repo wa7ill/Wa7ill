@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Adam 👋
 
-<!--
-**wa7ill/Wa7ill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mathematics & Computer Science student · Aspiring Software Engineer**
 
-Here are some ideas to get you started:
+I'm interested in programming, technology and problem-solving. I'm building my foundation in computer science, one project at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+
+- C programming — arrays, functions and problem-solving
+- Python — algorithms and programming fundamentals
+- Web development — HTML and CSS
+- Computer architecture — how computers work
+
+## Languages & tools
+
+`C` · `Python` · `HTML` · `CSS` · `VS Code`
+
+## What's next?
+
+- Build practical projects to apply what I learn.
+- Explore software engineering and artificial intelligence.
+- Learn Git and GitHub through hands-on practice.
+
+---
+
+*Always learning. Always building.*
